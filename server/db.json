@@ -1,0 +1,20 @@
+{
+  "post": [
+    {
+      "title": "Làm bài tập",
+      "image": "https://tuhoctiengtrung.vn/wp-content/uploads/2024/10/bai-tap-luyen-tu-vung-hsk-cac-cap-kem-dap-an.jpg",
+      "content": "phải nộp trước 12h",
+      "date": "2025-09-17",
+      "status": "published",
+      "id": 4
+    },
+    {
+      "title": "Học riki",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvF_tETEU4i9GT9FwBiTTZdOHeBxCcVpy-Bg&s",
+      "content": "xem vod",
+      "date": "2025-09-17",
+      "status": "published",
+      "id": 5
+    }
+  ]
+}
